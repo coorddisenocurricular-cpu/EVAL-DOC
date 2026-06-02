@@ -1,0 +1,6 @@
+{
+  "name": "Evaluación Docente ABDe",
+  "description": "Herramienta de evaluación docente automática basada en el modelo de Aprendizaje Basado en Desafíos (ABDe), con exporte directo a Google Sheets mediante Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
